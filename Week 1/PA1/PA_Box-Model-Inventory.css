@@ -1,0 +1,21 @@
+/* Box Model Inventory - copy of the internal stylesheet */
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; margin: 0;
+       background-color: #f1f5f9; color: #243447; }
+header { background-color: #233d5b; color: white;
+         padding: 24px; text-align: center; }
+h1 { margin: 0 0 10px; }
+nav a { color: white; padding: 8px; }
+main { max-width: 900px; margin: 24px auto; padding: 0 16px; }
+section { background-color: white; margin-bottom: 18px;
+          padding: 20px; border: 1px solid #cbd5e1;
+          border-radius: 8px; }
+h2, h3 { margin-top: 0; }
+table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+caption { text-align: left; padding-bottom: 8px; }
+th, td { padding: 12px; border: 1px solid #cbd5e1;
+         text-align: left; }
+th { background-color: #dbeafe; }
+aside { background-color: #e8f0fa; padding: 16px;
+        border-left: 4px solid #315b86; }
+footer { background-color: #233d5b; color: white; }
